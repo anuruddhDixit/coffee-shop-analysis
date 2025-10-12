@@ -1,0 +1,14 @@
+{
+  "daily_summary_csv": "analysis_output\\daily_summary.csv",
+  "plots": [
+    "analysis_output\\daily_revenue.png",
+    "analysis_output\\revenue_hist.png",
+    "analysis_output\\transactions_vs_revenue.png"
+  ],
+  "label_method": "median",
+  "label_threshold": 272.36,
+  "models_saved": [
+    "analysis_output\\rf_regressor_daily_revenue.pkl",
+    "analysis_output\\rf_classifier_business_good.pkl"
+  ]
+}

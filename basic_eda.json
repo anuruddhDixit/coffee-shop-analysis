@@ -1,0 +1,43 @@
+{
+  "n_rows": 3547,
+  "n_cols": 11,
+  "columns": [
+    "hour_of_day",
+    "cash_type",
+    "money",
+    "coffee_name",
+    "Time_of_Day",
+    "Weekday",
+    "Month_name",
+    "Weekdaysort",
+    "Monthsort",
+    "Date",
+    "Time"
+  ],
+  "dtypes": {
+    "hour_of_day": "int64",
+    "cash_type": "object",
+    "money": "float64",
+    "coffee_name": "object",
+    "Time_of_Day": "object",
+    "Weekday": "object",
+    "Month_name": "object",
+    "Weekdaysort": "int64",
+    "Monthsort": "int64",
+    "Date": "object",
+    "Time": "object"
+  },
+  "missing_values": {
+    "hour_of_day": 0,
+    "cash_type": 0,
+    "money": 0,
+    "coffee_name": 0,
+    "Time_of_Day": 0,
+    "Weekday": 0,
+    "Month_name": 0,
+    "Weekdaysort": 0,
+    "Monthsort": 0,
+    "Date": 0,
+    "Time": 0
+  }
+}
